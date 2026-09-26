@@ -1,3 +1,7 @@
 # ai-for-the-arts
 
-In this course I hope to further my understanding and knowledge of AI and coding and the different ways they inetract.
+### AI for the Arts and Humanities Portfolio
+
+This portfolio and repository is to be used to keep track of my progress in the AI in the arts and humanities labs, and to complete the tasks in the course lab book. My goals for this course are as follows:
+* Learn the basics of GitHub and Python
+* Find different ways to apply these skills in my other courses
